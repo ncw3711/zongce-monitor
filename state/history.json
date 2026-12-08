@@ -2260,5 +2260,19 @@
   "is_result": true,
   "focus": false,
   "deadlines": []
+ },
+ {
+  "title": "关于举办西南大学2026年校园包饺子大赛的通知",
+  "url": "http://gqt.swu.edu.cn/info/1006/2896.htm",
+  "date": "2026-12-07",
+  "source": "校团委·通知公告",
+  "cats": [
+   "DE-contest"
+  ],
+  "is_result": false,
+  "focus": false,
+  "deadlines": [
+   "2.材料报送：请各学院（部）于12月12日18:00前报送以下材料：《参赛报名表》（附件1，须经学院（部）团委盖章后扫描为PDF）、《物资清单表》（附件2，Word文档）、《创…"
+  ]
  }
 ]

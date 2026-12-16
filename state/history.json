@@ -2310,5 +2310,17 @@
   "is_result": false,
   "focus": true,
   "deadlines": []
+ },
+ {
+  "title": "中国地理学会关于2026年度重要学术会议推荐名单的公示",
+  "url": "https://www.gsc.org.cn/gsc/xueshuDetail.html?id=58&contentId=2579",
+  "date": "2026-12-11",
+  "source": "中国地理学会·公告公示",
+  "cats": [
+   "A-conf"
+  ],
+  "is_result": true,
+  "focus": false,
+  "deadlines": []
  }
 ]
